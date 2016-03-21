@@ -6,7 +6,7 @@ These are modifications since the previous release that require changes in your 
 
 
 ## Internal Changes ##
-These changes should not require modifications to your bindings calls, but represent major internal changes, often correlating to Rosette API functional changes indicated [here](https://developer.rosette.com/features-and-functions#introduction).
+These changes should not require modifications to your bindings calls, but represent major internal changes, often correlating to Rosette API functional changes indicated [here](https://developer.rosette.com/features-and-functions#release-notes).
 
 
 ### 1.0.0 ###
