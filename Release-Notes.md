@@ -5,10 +5,11 @@ These are modifications since the previous release that require changes in your 
 * Optional ContentType argument in endpoint calls currently does nothing.  The contentType parameter was removed, but the argument is being kept in the event of a change.  RosetteFile does accept ContentType for defining the file contents, but the other methods use "application/json" as the Content-Type.
 * Return type `Dictionary<string, object>` replaced with `RosetteResponse`, which provides properties for the Headers as `IDictionary<string, string>`, Content as `IDictionary<string, object>`, and ContentAsJSON as `JSON`.
 * Morphology endpoint `feature` variable updated to be an `enum` instead of a `string`, so that Intellisense can aid in choosing the desired feature.
+* **Methods and classes deprecated:** The `/matched-name` and `/translated-name` endpoints have been renamed to `/name-similarity` and `/name-translation` in the Rosette API, so the C# binding reflects those changes by adding new methods and classes reflecting those new endpoint names. Functions `matchedName` and `translatedName` and their corresponding classes have been deprecated.
 
 
 ## Internal Changes ##
-These changes should not require modifications to your bindings calls, but represent major internal changes, often correlating to Rosette API functional changes indicated [here](https://developer.rosette.com/features-and-functions#release-notes).
+These changes should not require modifications to your bindings calls, but represent major internal changes, often correlating to Rosette API functional changes indicated [here](https://developer.rosette.com/release-notes).
 
 ### 1.0.0 ###
 * Changed file handling from base64 encoding to multipart
