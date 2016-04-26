@@ -3,6 +3,9 @@ These are modifications since the previous release that require changes in your 
 
 ### 1.0.1 (Develop) ###
 
+### 1.1.0 ###
+* Nothing to write home about
+
 ### 1.0.0 ###
 * Optional ContentType argument in endpoint calls currently does nothing.  The contentType parameter was removed, but the argument is being kept in the event of a change.  RosetteFile does accept ContentType for defining the file contents, but the other methods use "application/json" as the Content-Type.
 * Return type `Dictionary<string, object>` replaced with `RosetteResponse`, which provides properties for the Headers as `IDictionary<string, string>`, Content as `IDictionary<string, object>`, and ContentAsJSON as `JSON`.
@@ -13,7 +16,9 @@ These are modifications since the previous release that require changes in your 
 ## Internal Changes ##
 These changes should not require modifications to your bindings calls, but represent major internal changes, often correlating to Rosette API functional changes indicated [here](https://developer.rosette.com/release-notes).
 
-### 1.0.1 (Develop) ###
+### 1.1.1 (Develop) ###
+
+### 1.1.0 ###
 * Retooled unit testing to provide better coverage
 * Internal code changes per unit test and functional test discoveries
 * Added a retry feature when encountering 429 (too many requests) errors.  The user may specify the number of retries, default 5, and the number of milliseconds between retries, default 500000, to reduce the number of 429s.
