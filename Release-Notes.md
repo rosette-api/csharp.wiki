@@ -1,7 +1,7 @@
 ## Critical Changes ##
 These are modifications since the previous release that require changes in your calls to the binding.
 
-### 1.0.1 (Develop) ###
+### 1.1.1 (Develop) ###
 
 ### 1.1.0 ###
 * Nothing to write home about
