@@ -2,6 +2,7 @@
 These are modifications since the previous release that require changes in your calls to the binding.
 
 ### 1.1.1 (Develop) ###
+* Added `api.SetOption(name, value)`, `api.GetOption(name)` and `api.ClearOptions()` to allow a user to set options directly.  Setting an option to `null` removes it from the option dictionary.
 
 ### 1.1.0 ###
 * Nothing to write home about
