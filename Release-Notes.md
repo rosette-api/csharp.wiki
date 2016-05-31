@@ -1,7 +1,7 @@
 ## Critical Changes ##
 These are modifications since the previous release that require changes in your calls to the binding.
-
-### 1.1.1 (Develop) ###
+### 1.1.3 (Develop) ###
+### 1.1.2 ###
 * Added `api.SetOption(name, value)`, `api.GetOption(name)` and `api.ClearOptions()` to allow a user to set options directly.  Setting an option to `null` removes it from the option dictionary.
 
 ### 1.1.0 ###
@@ -17,7 +17,7 @@ These are modifications since the previous release that require changes in your 
 ## Internal Changes ##
 These changes should not require modifications to your bindings calls, but represent major internal changes, often correlating to Rosette API functional changes indicated [here](https://developer.rosette.com/release-notes).
 
-### 1.1.1 (Develop) ###
+### 1.1.3 (Develop) ###
 
 ### 1.1.0 ###
 * Retooled unit testing to provide better coverage
