@@ -18,6 +18,8 @@ These are modifications since the previous release that require changes in your 
 These changes should not require modifications to your bindings calls, but represent major internal changes, often correlating to Rosette API functional changes indicated [here](https://developer.rosette.com/release-notes).
 
 ### 1.1.3 (Develop) ###
+* Binding reflects unification of entities and entities/linked endpoints; entities returns a new response model which includes QIDs by default
+* linkEntities option is available to turn off QIDs 
 
 ### 1.1.0 ###
 * Retooled unit testing to provide better coverage
