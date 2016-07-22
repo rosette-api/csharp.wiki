@@ -1,6 +1,8 @@
 ## Critical Changes ##
 These are modifications since the previous release that require changes in your calls to the binding.
-### 1.1.3 (Develop) ###
+### 1.2.1 (Develop) ###
+
+### 1.2.0 ###
 * Binding reflects unification of `/entities` and `/entities/linked` endpoints; `/entities` returns a new response model which includes QIDs by default
 * EntitiesLinked object and resolveEntities parameter are not available anymore (use Entity instead)
 * linkEntities option is available to turn off QIDs through `EntitiesCAPI.SetOption("linkEntities", false);` 
@@ -22,7 +24,9 @@ These are modifications since the previous release that require changes in your 
 ## Internal Changes ##
 These changes should not require modifications to your bindings calls, but represent major internal changes, often correlating to Rosette API functional changes indicated [here](https://developer.rosette.com/release-notes).
 
-### 1.1.3 (Develop) ###
+### 1.2.1 (Develop) ###
+
+### 1.2.0 ###
 * Modified 429 retry timeout default to 5000ms
 * Modified HttpClient Timeout default to null (let the server dictate the timeout)
 
