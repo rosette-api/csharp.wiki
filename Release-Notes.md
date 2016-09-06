@@ -1,6 +1,7 @@
 ## Critical Changes ##
 These are modifications since the previous release that require changes in your calls to the binding.
 ### 1.2.1 (Develop) ###
+* Content property of the RosetteResponse class deprecated and substituted by the strongly typed properties in the Response classes (e.g. MorphologyResponse) that inherit from RosetteResponse.
 
 ### 1.2.0 ###
 * Binding reflects unification of `/entities` and `/entities/linked` endpoints; `/entities` returns a new response model which includes QIDs by default
@@ -25,7 +26,10 @@ These are modifications since the previous release that require changes in your 
 These changes should not require modifications to your bindings calls, but represent major internal changes, often correlating to Rosette API functional changes indicated [here](https://developer.rosette.com/release-notes).
 
 ### 1.2.1 (Develop) ###
-
+* Strongly-typed, endpoint-specific classes that inherit from RosetteResponse added
+* A new RosetteEntity class has constants for soft coding entity types returned by the RosetteAPI and, among other properties, an ID property of type EntityID. The EntityID class has a GetWikipediaURL() method that returns the link to Wikipedia if the ID is a QID and successfully gets a response from Wikipedia or null in any other case.
+* Added TextEmbedding endpoint.  The Text Embedding endpoint returns a single vector of floating point numbers for your input, known as a text embedding. Among other uses, a text embedding enables you to calculate the similarity between two documents or two words.
+ 
 ### 1.2.0 ###
 * Modified 429 retry timeout default to 5000ms
 * Modified HttpClient Timeout default to null (let the server dictate the timeout)
