@@ -1,7 +1,9 @@
 ## Critical Changes ##
 These are modifications since the previous release that require changes in your calls to the binding.
+
 ### 1.3.1 (Develop) ###
 * Bug fixed.  One way of calling the new TextEmbedding endpoint returned a RelationshipResponse; this has been fixed to return a TextEmbeddingResponse.
+
 ### 1.3.0 ###
 * Content property of the RosetteResponse class deprecated and substituted by the strongly typed properties in the Response classes (e.g. MorphologyResponse) that inherit from RosetteResponse.
 
