@@ -1,7 +1,12 @@
 ## Critical Changes ##
 These are modifications since the previous release that require changes in your calls to the binding.
 
-### 1.3.2 (Develop) ###
+### 1.4.1 (Develop) ###
+### 1.4.0 (Develop) ###
+* Strongly type response objects for each endpoint have been added to reduce the impact of changes from the server
+* RosetteResponse deprecated
+* syntax dependencies endpoint added
+
 ### 1.3.1 ###
 * Bug fixed.  One way of calling the new TextEmbedding endpoint returned a RelationshipResponse; this has been fixed to return a TextEmbeddingResponse.
 
@@ -30,7 +35,8 @@ These are modifications since the previous release that require changes in your 
 ## Internal Changes ##
 These changes should not require modifications to your bindings calls, but represent major internal changes, often correlating to Rosette API functional changes indicated [here](https://developer.rosette.com/release-notes).
 
-### 1.3.2 (Develop) ###
+### 1.4.1 (Develop) ###
+
 ### 1.3.0 ###
 * Strongly-typed, endpoint-specific classes that inherit from RosetteResponse added
 * A new RosetteEntity class has constants for soft coding entity types returned by the RosetteAPI and, among other properties, an ID property of type EntityID. The EntityID class has a GetWikipediaURL() method that returns the link to Wikipedia if the ID is a QID and successfully gets a response from Wikipedia or null in any other case.
