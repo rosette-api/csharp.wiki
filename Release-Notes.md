@@ -2,7 +2,7 @@
 These are modifications since the previous release that require changes in your calls to the binding.
 
 ### 1.4.1 (Develop) ###
-### 1.4.0 (Develop) ###
+### 1.4.0 ###
 * Strongly type response objects for each endpoint have been added to reduce the impact of changes from the server
 * RosetteResponse deprecated
 * syntax dependencies endpoint added
