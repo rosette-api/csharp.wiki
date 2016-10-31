@@ -2,8 +2,10 @@
 These are modifications since the previous release that require changes in your calls to the binding.
 
 ### 1.4.2 (Develop) ###
+
 ### 1.4.1 ###
 * SyntaxDependenciesResponse restructured: The new format is List<SentenceWithDependencies> Sentences and List<string> Tokens.  This new format was introduced because the old format of List<Dependencies> Dependencies and List<string> Tokens did not account for input with more than one sentence.
+
 ### 1.4.0 ###
 * Strongly type response objects for each endpoint have been added to reduce the impact of changes from the server
 * RosetteResponse deprecated
@@ -38,8 +40,10 @@ These are modifications since the previous release that require changes in your 
 These changes should not require modifications to your bindings calls, but represent major internal changes, often correlating to Rosette API functional changes indicated [here](https://developer.rosette.com/release-notes).
 
 ### 1.4.2 (Develop) ###
+
 ### 1.4.1 ###
 * Fixed duplicate key bug that occurred when multiple relationships were returned in a RelationshipResponse.
+
 ### 1.3.0 ###
 * Strongly-typed, endpoint-specific classes that inherit from RosetteResponse added
 * A new RosetteEntity class has constants for soft coding entity types returned by the RosetteAPI and, among other properties, an ID property of type EntityID. The EntityID class has a GetWikipediaURL() method that returns the link to Wikipedia if the ID is a QID and successfully gets a response from Wikipedia or null in any other case.
