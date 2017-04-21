@@ -2,6 +2,9 @@
 These are modifications since the previous release that require changes in your calls to the binding.
 
 ### 1.5.1 (Develop) ###
+* new NameDeduplication endpoint
+* new Transliteration endpoint
+* new examples for each
 
 ### 1.4.1 ###
 * SyntaxDependenciesResponse restructured: The new format is List<SentenceWithDependencies> Sentences and List<string> Tokens.  This new format was introduced because the old format of List<Dependencies> Dependencies and List<string> Tokens did not account for input with more than one sentence.
@@ -40,6 +43,8 @@ These are modifications since the previous release that require changes in your 
 These changes should not require modifications to your bindings calls, but represent major internal changes, often correlating to Rosette API functional changes indicated [here](https://developer.rosette.com/release-notes).
 
 ### 1.5.1 (Develop) ###
+* Unit tests added for name deduplication and transliteration
+* minor code cleanup (removed unnecessary using)
 
 ### 1.4.1 ###
 * Fixed duplicate key bug that occurred when multiple relationships were returned in a RelationshipResponse.
