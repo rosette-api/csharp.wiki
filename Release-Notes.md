@@ -1,7 +1,10 @@
 ## API Changes ##
 These are modifications since the previous release that may require changes in your calls to the binding.
 
-### 1.7.1 (Develop) ###
+### 1.7.3 (Develop) ###
+
+### 1.7.2 ###
+* Fixed a nuspec problem that was causing issues with Nuget install/upgrade
 
 ### 1.7.0 ###
 * new NameDeduplication endpoint
@@ -45,7 +48,7 @@ These are modifications since the previous release that may require changes in y
 ## Internal Changes ##
 These changes should not require modifications to your bindings calls, but represent major internal changes, often correlating to Rosette API functional changes indicated [here](https://developer.rosette.com/release-notes).
 
-### 1.7.1 (Develop) ###
+### 1.7.3 (Develop) ###
 
 ### 1.7.0 ###
 * Unit tests added for name deduplication and transliteration
