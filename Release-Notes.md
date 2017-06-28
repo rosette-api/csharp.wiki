@@ -2,6 +2,8 @@
 These are modifications since the previous release that may require changes in your calls to the binding.
 
 ### 1.7.3 (Develop) ###
+* Removed dependency on System.Web.Script.Serialization in order to offer compatibility with .Net Core
+* Added methods for setting, getting and clearing Url Parameters to be used for Uri query string
 
 ### 1.7.2 ###
 * Fixed a nuspec problem that was causing issues with Nuget install/upgrade
@@ -49,6 +51,7 @@ These are modifications since the previous release that may require changes in y
 These changes should not require modifications to your bindings calls, but represent major internal changes, often correlating to Rosette API functional changes indicated [here](https://developer.rosette.com/release-notes).
 
 ### 1.7.3 (Develop) ###
+* Code cleanup per Analysis.  Should be no outward facing changes.
 
 ### 1.7.0 ###
 * Unit tests added for name deduplication and transliteration
