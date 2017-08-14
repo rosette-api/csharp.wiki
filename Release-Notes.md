@@ -2,6 +2,9 @@
 These are modifications since the previous release that may require changes in your calls to the binding.
 
 ### 1.7.4 (Develop) ###
+* Client property changed to read-only.  The http client is set during class instantiation, either externally or internally.  The Client property is available to allow the use of the existing instance in other instances.
+* Concurrency property changed to read-only.  Since concurrency requires a reset of the http client, and the internal client self-adjusts to the maximum allowable concurrency as set by the Rosette API plan, there is no need to change it during a run.
+* URLString property changed to read-only.  The url string is the base url, e.g. https://api.rosette.com, and should not be changed during the lifetime of the class.  If a different url string is desired, instantiate a new class. 
 
 ### 1.7.3 ###
 * Removed dependency on System.Web.Script.Serialization in order to offer compatibility with .Net Core
@@ -53,6 +56,10 @@ These are modifications since the previous release that may require changes in y
 These changes should not require modifications to your bindings calls, but represent major internal changes, often correlating to Rosette API functional changes indicated [here](https://developer.rosette.com/release-notes).
 
 ### 1.7.4 (Develop) ###
+* Changed to read-only: Client, Concurrency, URLString
+* Internal http client set to class level variable
+* Runtime http client changes moved to the Property that causes the change
+* Removed SetupClient() call from each endpoint process.  SetupClient() is called on startup and if the Concurrency changes.
 
 ### 1.7.3 ###
 * Code cleanup per Analysis.  Should be no outward facing changes.
