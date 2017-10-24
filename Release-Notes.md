@@ -1,7 +1,8 @@
 ## API Changes ##
 These are modifications since the previous release that may require changes in your calls to the binding.
+### 1.8.1 (Develop) ###
 
-### 1.7.4 (Develop) ###
+### 1.8.0 ###
 * New Topics endpoint
 * New Topics example
 * Client property changed to read-only.  The http client is set during class instantiation, either externally or internally.  The Client property is available to allow the use of the existing instance in other instances.
@@ -56,8 +57,9 @@ These are modifications since the previous release that may require changes in y
 
 ## Internal Changes ##
 These changes should not require modifications to your bindings calls, but represent major internal changes, often correlating to Rosette API functional changes indicated [here](https://developer.rosette.com/release-notes).
+### 1.8.1 (Develop) ###
 
-### 1.7.4 (Develop) ###
+### 1.8.0 ###
 * TopicsResponse.cs, Concept.cs and KeyPhrase.cs created to support Topics
 * Topics unit tests added
 * Changed to read-only: Client, Concurrency, URLString
