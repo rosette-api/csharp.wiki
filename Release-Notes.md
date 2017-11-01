@@ -1,6 +1,6 @@
 ## API Changes ##
 These are modifications since the previous release that may require changes in your calls to the binding.
-### 1.8.1 (Develop) ###
+### 1.8.2 (Develop) ###
 
 ### 1.8.0 ###
 * New Topics endpoint
@@ -57,7 +57,11 @@ These are modifications since the previous release that may require changes in y
 
 ## Internal Changes ##
 These changes should not require modifications to your bindings calls, but represent major internal changes, often correlating to Rosette API functional changes indicated [here](https://developer.rosette.com/release-notes).
-### 1.8.1 (Develop) ###
+### 1.8.2 (Develop) ###
+
+### 1.8.1 ###
+* Wrapped SetupClient in a lock in order to prevent collisions during concurrent runs
+* Clean up of deprecated calls in unit test mocks
 
 ### 1.8.0 ###
 * TopicsResponse.cs, Concept.cs and KeyPhrase.cs created to support Topics
