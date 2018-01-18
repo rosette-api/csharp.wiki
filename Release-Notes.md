@@ -1,6 +1,13 @@
 ## API Changes ##
 These are modifications since the previous release that may require changes in your calls to the binding.
-### 1.8.2 (Develop) ###
+### 1.9.1 (Develop) ###
+
+### 1.9.0 ###
+* Multilingual language identification example
+* User Agent includes runtime version
+
+### 1.8.1 ###
+* Changed some internal plumbing to reduce the chance of concurrency collisions if the concurrency count is updated during a run
 
 ### 1.8.0 ###
 * New Topics endpoint
