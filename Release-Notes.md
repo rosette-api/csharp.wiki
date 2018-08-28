@@ -2,22 +2,8 @@
 These are modifications since the previous release that may require changes in your calls to the binding.
 
 ### 1.11.0 (August 27, 2018)
-#### For all endpoints (excluding Name Similarity, Name Translation, Name Deduplication, info, and ping) 
-* Added a method to get supported languages per endpoint: `HttpRosetteAPI.getSupportedLanguages(String endpoint)`. This method will return a `SupportedLanguageResponse` containing information about the supported languages and scripts.
-
-#### Language Identification
-* `LanguageOptions` now includes the `Boolean` field `koreanDialects` to control whether North and South Korean should be returned instead of Korean.
-
-#### Categorization
-* `CategoriesOptions` class now includes Boolean `singleLabel` and Float `scoreThreshold` parameters.  Additionally, the `numCategories` option has been deprecated.  Users should instead use the `scoreThreshold` option to control the returned results.  The default mode for the `/categories` endpoint is now multilabel, and users should set the `singleLabel` option to `true` to return to the old (pre 1.11.0) behavior.
-* `CategoriesResponse` class now contains a list of `CategoryLabel`s.  A `CategoryLabel` class contains the same fields as the previously used `Label` class, but also includes a Double `score` field representing the label's raw score.  This value can be between negative infinity and infinity.
-
-#### Text Embedding
-* There is a new `TextEmbeddingOptions` class, which allows users to request per-token embeddings from the `/text-embedding` endpoint. This can be enabled by setting `perToken` to `true`.
+* The `TextEmbeddingResponse` class now allows users to request per-token embeddings from the `/text-embedding` endpoint. This can be enabled by setting `perToken` to `true`.
 * The `TextEmbeddingResponse` class `embedding` field has been renamed to `documentEmbedding`. Additionally, two fields, `tokens` and `tokenEmbeddings`, have been added to the class in order to reflect the `/text-embedding` endpoint's new support for per-token embeddings.
-
-#### Entity Extraction and Linking
-* There’s a new option in `EntitiesOptions`, `includeDBpediaType` (off by default), that, when enabled, returns both the new DBpedia entity types as well as the extended range of possible macro entity types. See the Rosette Cloud/Enterprise release notes for additional information. 
 
 ### 1.9.1 (Develop) ###
 
