@@ -1,5 +1,7 @@
 ## API Changes ##
 These are modifications since the previous release that may require changes in your calls to the binding.
+### 1.12.1 (December 11, 2018)
+* No functional changes.  Infrastructure related.
 
 ### 1.11.0 (August 27, 2018)
 * The `TextEmbeddingResponse` class now allows users to request per-token embeddings from the `/text-embedding` endpoint. This can be enabled by setting `perToken` to `true`.
