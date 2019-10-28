@@ -1,6 +1,9 @@
 ## API Changes ##
 These are modifications since the previous release that may require changes in your calls to the binding.
 
+### 1.14.3 (October 23, 2019)
+* New AddressSimilarity endpoint
+
 ### 1.14.0 (September 10, 2019)
 * added new `/entities` response field `permId`.
 * added new `/entities` response field `dbpediaTypes`.
