@@ -1,6 +1,9 @@
 ## API Changes ##
 These are modifications since the previous release that may require changes in your calls to the binding.
 
+### 1.14.5 (May 7, 2021)
+* Upgrade `System.Net.Http` dependency from 4.3.3 to 4.3.4.
+
 ### 1.14.4 (June 16, 2020)
 * Support unfielded addresses and update address example for /address-similarity
 
