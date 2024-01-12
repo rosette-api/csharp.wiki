@@ -1,6 +1,12 @@
 ## API Changes ##
 These are modifications since the previous release that may require changes in your calls to the binding.
 
+### 1.28.0 (12 January 2024)
+* Upgrade Newtonsoft.Json from 10.0.2 to 13.0.2.
+* Upgrade log4net from 2.0.10 to 2.0.15.
+* Add support for the `/events` endpoint.
+* Add support for negation in the `/events` endpoint.
+
 ### 1.14.5 (May 7, 2021)
 * Upgrade `System.Net.Http` dependency from 4.3.3 to 4.3.4.
 
