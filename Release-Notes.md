@@ -1,6 +1,12 @@
 ## API Changes ##
 These are modifications since the previous release that may require changes in your calls to the binding.
 
+### 1.29.0 (19 April 2024)
+* Add support and example for `/record-similarity`
+* Added information about the indoc-coref option to `/entities` example
+* Website, logo, email address and other branding updates.
+* Fixed `/events` negation example
+
 ### 1.28.0 (12 January 2024)
 * Upgrade Newtonsoft.Json from 10.0.2 to 13.0.2.
 * Upgrade log4net from 2.0.10 to 2.0.15.
