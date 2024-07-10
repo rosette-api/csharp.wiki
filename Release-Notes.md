@@ -1,6 +1,18 @@
 ## API Changes ##
 These are modifications since the previous release that may require changes in your calls to the binding.
 
+### 1.30.0 (10 July 2024)
+* FieldedDateRecord and FieldedAddressRecord fields are expanded
+* Added info messages to RecordSimilarityResponse and RecordSimilarityResult
+* RecordSimilarityProperties supports sending parameters or parameterUniverse
+* RecordSimilarityFieldInfo now have a scoreIfNull field, to specify a value for when a field is missing in a record
+
+Breaking changes
+* Response will deserialize fields to UnknownFieldRecord objects
+* Changed error to be a list of string in RecordSimilarityResult
+* FieldedAddressRecord no longer has an address field
+* RecordFieldType changed from an enum to a class with public static String values
+
 ### 1.29.0 (19 April 2024)
 * Add support and example for `/record-similarity`
 * Added information about the indoc-coref option to `/entities` example
