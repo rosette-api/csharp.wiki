@@ -1,6 +1,10 @@
 ## API Changes ##
 These are modifications since the previous release that may require changes in your calls to the binding.
 
+### 1.31.0 (22 November 2024)
+* Rebranding Rosette -> Analytics
+* Use new url and api key header.
+
 ### 1.30.0 (10 July 2024)
 * FieldedDateRecord and FieldedAddressRecord fields are expanded
 * Added info messages to RecordSimilarityResponse and RecordSimilarityResult
