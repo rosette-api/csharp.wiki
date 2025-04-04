@@ -1,6 +1,9 @@
 ## API Changes ##
 These are modifications since the previous release that may require changes in your calls to the binding.
 
+### 1.33.0 (04 April 2025)
+* Deserialize extendedInformation into the TranslateNamesResponse
+
 ### 1.31.0 (22 November 2024)
 * Rebranding Rosette -> Analytics
 * Use new url and api key header.
