@@ -1,5 +1,7 @@
 ## API Changes ##
 These are modifications since the previous release that may require changes in your calls to the binding.
+### 1.36.0 (17 December 2025)
+* Added support for rni_string, rni_number, rni_boolean field types for record similarity
 
 ### 1.33.0 (04 April 2025)
 * Deserialize extendedInformation into the TranslateNamesResponse
